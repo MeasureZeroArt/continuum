@@ -1,0 +1,10 @@
+*.blend[0-9]*
+*.exr
+*.avif
+*.jxr
+*.png
+!studies/Continuum-06/Comparison-FineRaw.png
+*.log
+.env*
+__pycache__/
+output/
