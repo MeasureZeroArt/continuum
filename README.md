@@ -4,7 +4,7 @@ Measure Zero · 2026 · Blender 5.3.1 / Cycles
 
 Thirty-one fins of absorbing glass sit on a shallow arc. The white studio lights remain constant; the thickness of glass along each light path changes what reaches the camera.
 
-[Open the panoramic scene](studies/Continuum-07/Continuum-East-12800x3600.blend) or start with the [proof instructions](docs/reproduction.md). Full-resolution renders are distributed separately. This private working archive is not yet licensed for redistribution.
+[Open the panoramic scene](studies/Continuum-07/Continuum-East-12800x3600.blend) or start with the [proof instructions](docs/reproduction.md). [View the exhibition and download the wallpapers](https://measurezero.art/continuum/). This repository documents the process; no open-source or redistribution license has been granted.
 
 ## Decisions, in order
 
