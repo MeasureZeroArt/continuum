@@ -13,6 +13,7 @@ Thirty-one fins of absorbing glass sit on a shallow arc. The white studio lights
 - **04** · [Thickness](studies/Continuum-04/Thickness.jpg). Variable thickness added complexity without improving the composition. The selected panes are uniform.
 - **05–06** · The first large proof exposed ripples. Increased vertical mesh density, rounded edges and higher sampling improved the reflections. [Denoising comparison](studies/Continuum-06/Comparison-FineRaw.png).
 - **07** · Final panoramic composition and HDR export. Raw and denoised passes come from one run. The HDR grade lifts the highlights without lifting the whole floor.
-- **09–10** · [Landscape](studies/Continuum-09/Desktop.jpg), [portrait](studies/Continuum-09/Portrait.jpg) and [foldable](studies/Continuum-09/Duo.jpg). A keeps the negative space; F moves into the glass rather than squeezing the full silhouette into a narrow frame. Study 09 contains both composition proofs; Study 10 includes the landscape production scene.
+- **09–10** · [Landscape](studies/Continuum-09/Desktop.jpg), [portrait](studies/Continuum-09/Portrait.jpg) and [foldable](studies/Continuum-09/Duo.jpg). A keeps the negative space; F moves into the glass rather than squeezing the full silhouette into a narrow frame. Study 09 contains both composition proofs; Study 10 includes both production scenes.
+- **11** · [Edition board](studies/Continuum-11/editions.jpg). Crop and resize in scene-linear light before the SDR and HDR display transforms. See [export steps](studies/Continuum-11/README.md).
 
 [Authorship](AUTHORSHIP.md) · [Acknowledgements](ACKNOWLEDGEMENTS.md)
